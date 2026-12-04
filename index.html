@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RutaBus - Rutas</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6fa;color:#1d3248}
+header{background:#1d3248;border-bottom:3px solid #f5821f;display:flex;justify-content:space-between;align-items:center;padding:14px 24px}
+.logo{color:#fff;font-weight:bold;font-size:22px}.logo span{color:#f5821f}
+nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:14px}nav a.activo{font-weight:bold;border-bottom:2px solid #f5821f}
+main{max-width:760px;margin:28px auto;padding:0 16px}
+table{width:100%;border-collapse:collapse;background:#fff}th{background:#1d3248;color:#fff;text-align:left}
+th,td{padding:10px;border-bottom:1px solid #dde3ec}td.ruta{color:#f5821f;font-weight:bold}
+label{display:block;font-weight:bold;margin-top:12px}input,select,textarea{width:100%;padding:9px;box-sizing:border-box;border:1px solid #c5cedb;border-radius:4px;font:inherit}
+button{margin-top:16px;background:#f5821f;color:#fff;border:0;padding:10px 20px;border-radius:4px;font-weight:bold;cursor:pointer}
+.resultado{margin-top:16px;background:#fff;border-left:4px solid #f5821f;padding:12px}
+footer{background:#1d3248;color:#fff;text-align:center;font-size:12px;padding:12px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Ruta<span>Bus</span></div>
+  <nav><a href="index.html" class="activo">Rutas</a><a href="horarios.html">Horarios</a><a href="contacto.html">Contacto</a></nav>
+</header>
+<main>
+  <h1>Horarios de los buses de la universidad</h1>
+  <p>Consulta la hora de salida y de llegada de cada ruta.</p>
+  <table>
+    <tr><th>Ruta</th><th>Recorrido</th><th>Sale</th><th>Llega</th><th>Días</th></tr>
+    <tr><td class="ruta">Ruta 1</td><td>Campus – Centro</td><td>06:30</td><td>07:15</td><td>Lunes a viernes</td></tr>
+  </table>
+</main>
+<footer>RutaBus · Prototipo del taller de Control de versiones</footer>
+</body>
+</html>
